@@ -1,0 +1,258 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="836.8,1350.4" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.SMTP.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>UiPath.Activities.Contracts</x:String>
+      <x:String>UiPath.Mail.Outlook.Activities</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.Mail.IMAP.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Activities.Contracts</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Automate email sending based on Excel data" DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="885.2,1149.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="RR" />
+      <Variable x:TypeArguments="sd:DataTable" Name="bdt" />
+      <Variable x:TypeArguments="x:Int32" Name="index" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="468.8,166.4" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="Excel" />
+    <ui:ReadRange Range="{x:Null}" AddHeaders="True" DataTable="[RR]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="468.8,120" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="Need to Mail " WorkbookPath="D:\GAme\Company Follow Up.xlsx" />
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="468.8,56.8" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,143.2" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:BuildDataTable DataTable="[bdt]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="416,83.2" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;Company&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Name&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Email&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="[index]" DataTable="[RR]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="468.8,752" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+      <ui:ForEachRow.Body>
+        <ActivityAction x:TypeArguments="sd:DataRow">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="467.2,579.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="variable1" />
+              <Variable x:TypeArguments="x:String" Name="Company" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Assign sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_1">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[Company]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[CurrentRow(0).ToString]</InArgument>
+              </Assign.Value>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Assign>
+            <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="433.6,122.4" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="[Char.ToUpper(CurrentRow(0).ToString(0)) + CurrentRow(0).ToString.Substring(1).ToLower()]">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </WriteLine>
+            <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Body="[&quot;&lt;html&gt;&#xD;&#xA;&lt;head&gt;&#xD;&#xA;&lt;style&gt;&#xD;&#xA;  body {&#xD;&#xA;    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;&#xD;&#xA;    line-height: 1.5;&#xD;&#xA;    color: #333333;&#xD;&#xA;    max-width: 550px;&#xD;&#xA;    margin: 0 auto;&#xD;&#xA;    padding: 20px;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  p {&#xD;&#xA;    font-size: 14px;&#xD;&#xA;    margin-bottom: 14px;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  .header {&#xD;&#xA;    font-size: 18px;&#xD;&#xA;    font-weight: 600;&#xD;&#xA;    margin-bottom: 16px;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  .compact-table {&#xD;&#xA;    border-collapse: collapse;&#xD;&#xA;    width: 100%;&#xD;&#xA;    margin: 15px 0;&#xD;&#xA;    font-size: 13px;&#xD;&#xA;    border: 1px solid #e0e0e0;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  .compact-table th {&#xD;&#xA;    text-align: left;&#xD;&#xA;    padding: 6px 8px;&#xD;&#xA;    font-weight: 600;&#xD;&#xA;    border-bottom: 1px solid #e0e0e0;&#xD;&#xA;    width: 30%;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  .compact-table td {&#xD;&#xA;    padding: 6px 8px;&#xD;&#xA;    border-bottom: 1px solid #e0e0e0;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  .compact-table tr:last-child td {&#xD;&#xA;    border-bottom: none;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  .signature {&#xD;&#xA;    margin-top: 20px;&#xD;&#xA;    font-size: 13px;&#xD;&#xA;  }&#xD;&#xA;  &#xD;&#xA;  .signature a {&#xD;&#xA;    color: #0066cc;&#xD;&#xA;    text-decoration: none;&#xD;&#xA;  }&#xD;&#xA;&lt;/style&gt;&#xD;&#xA;&lt;/head&gt;&#xD;&#xA;&lt;body&gt;&#xD;&#xA;&#xD;&#xA;&lt;p&gt;Dear &quot;+CurrentRow(2).ToString+&quot;,&lt;/p&gt;&#xD;&#xA;&#xD;&#xA;&lt;p&gt;Greetings. I hope you're doing well.&lt;/p&gt;&#xD;&#xA;&#xD;&#xA;&lt;p&gt;I’m reaching out to request your referral for the &lt;strong&gt;RPA Developer&lt;/strong&gt; position at &quot;+CurrentRow(0).ToString()+&quot;. With nearly 3 years of hands-on RPA experience in &lt;strong&gt;UiPath, Automation Anywhere, and Power Automate&lt;/strong&gt;, I’ve successfully delivered automation projects that streamlined business operations, optimized workflows, and improved efficiency.&lt;/p&gt;&#xD;&#xA;&#xD;&#xA;&lt;p&gt;Currently, I’m working with &lt;strong&gt;StayAhead, Coimbatore&lt;/strong&gt;, leading automation initiatives in the healthcare domain — integrating systems like Epic Hyperspace, Teams, and OneDrive using UiPath and Power Automate. Previously, at &lt;strong&gt;ClaySys Technologies&lt;/strong&gt;, I developed 10+ end-to-end RPA solutions using ReFramework, OCR, and APIs, reducing workflow disruptions by 30% and manual errors by 25%.&lt;/p&gt;&#xD;&#xA;&#xD;&#xA;&lt;table class='compact-table'&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Current Company&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;StayAhead, Coimbatore&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Total Experience&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;~2.10 Years (RPA Development)&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Key Skills&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;UiPath, Automation Anywhere, Power Automate, SQL, Python, Java, API, OCR, ReFramework&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Education&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;B.E., SNS College of Technology (CGPA: 8.45)&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Location&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;Coimbatore (Open to PAN India / Remote)&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Availability&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;Notice Period (Last Working Day: 18 Apr 2025)&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Current CTC&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;2 LPA&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;  &lt;tr&gt;&#xD;&#xA;    &lt;td&gt;&lt;strong&gt;Expected CTC&lt;/strong&gt;&lt;/td&gt;&#xD;&#xA;    &lt;td&gt;4–5 LPA&lt;/td&gt;&#xD;&#xA;  &lt;/tr&gt;&#xD;&#xA;&lt;/table&gt;&#xD;&#xA;&#xD;&#xA;&lt;p&gt;I’ve attached my updated resume for your kind reference. I would truly appreciate it if you could consider referring me for a suitable &lt;strong&gt;RPA Developer&lt;/strong&gt; opportunity within your organization.&lt;/p&gt;&#xD;&#xA;&#xD;&#xA;&lt;p&gt;Thank you very much for your time and support. Please feel free to reach out if any additional information is required.&lt;/p&gt;&#xD;&#xA;&#xD;&#xA;&lt;div class='signature'&gt;&#xD;&#xA;  &lt;p&gt;Best regards,&lt;/p&gt;&#xD;&#xA;  &lt;p&gt;&lt;strong&gt;SAYED TABREZ R&lt;/strong&gt;&lt;br&gt;&#xD;&#xA;  RPA Developer&lt;br&gt;&#xD;&#xA;  Coimbatore, India&lt;br&gt;&#xD;&#xA;  Mobile: &lt;a href='tel:+917708955014'&gt;+91 77089 55014&lt;/a&gt;&lt;br&gt;&#xD;&#xA;  LinkedIn: &lt;a href='https://www.linkedin.com/in/sayedtabrezr14'&gt;linkedin.com/in/sayedtabrezr14&lt;/a&gt;&lt;br&gt;&#xD;&#xA;  GitHub: &lt;a href='https://github.com/Sayed-Tabrez-Developer'&gt;github.com/Sayed-Tabrez-Developer&lt;/a&gt;&lt;br&gt;&#xD;&#xA;  Email: &lt;a href='mailto:sayedtabrezr@gmail.com'&gt;sayedtabrezr@gmail.com&lt;/a&gt;&lt;/p&gt;&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&#xD;&#xA;&lt;/body&gt;&#xD;&#xA;&lt;/html&gt;&quot;]" DisplayName="Send SMTP Mail Message" Email="sayedtabrezr@gmail.com" EnableSSL="True" From="sayedtabrezr@gmail.com" sap:VirtualizedContainerService.HintSize="433.6,178.4" sap2010:WorkflowViewState.IdRef="SendMail_5" IgnoreCRL="False" IsBodyHtml="True" Name="Sayed Tabrez" Password="ttec etnf gfli ngqy" Port="587" SecureConnection="Auto" Server="smtp.gmail.com" Subject="[&quot;Referral Request for RPA Developer Role at &quot;+Company]" To="[CurrentRow(1).ToString.ToLower.Trim]">
+              <ui:SendMail.Files>
+                <scg:List x:TypeArguments="InArgument(x:String)" Capacity="4">
+                  <InArgument x:TypeArguments="x:String">C:\Users\Riyaz\Downloads\Sayed Tabrez CV.pdf</InArgument>
+                </scg:List>
+              </ui:SendMail.Files>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:SendMail>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="433.6,56.8" sap2010:WorkflowViewState.IdRef="CommentOut_3">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="433.6,48" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,229.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Body="[&quot;&lt;html&gt;&lt;body&gt;&lt;p&gt;Dear &quot;+CurrentRow(2).ToString+&quot;,&lt;/p&gt;&lt;p&gt;Greetings! I hope this message finds you well.&lt;/p&gt;&lt;p&gt;I am writing To express my interest In the RPA Developer position at &quot;+Company+&quot;.  With 2.1 years Of experience In RPA development And expertise In UiPath, Java, Power Automate, And JavaScript, I am confident that my skills align With the requirements Of the position. My current role As an RPA Developer at ClaySys Technologies has allowed Me To successfully implement various automation solutions.&lt;/p&gt;&lt;p&gt;Below are my details For your consideration:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Current Payroll Company:&lt;/strong&gt; ClaySys Technologies&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Relevant Experience:&lt;/strong&gt; 2.1 Years&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Current Location:&lt;/strong&gt; Coimbatore, TN, IN&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Preferred Job Location:&lt;/strong&gt; PAN India&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Notice Period:&lt;/strong&gt; Serving notice period&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Last Working Date:&lt;/strong&gt; April 18th 2025&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Current Salary (CTC):&lt;/strong&gt; 2 LPA&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Expected Salary (CTC):&lt;/strong&gt; 4 LPA&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;I have attached my Resume For your reference, which provides more details about my experience. I would deeply appreciate the opportunity To contribute my skills As an RPA Developer To &quot;+Company+&quot;.&lt;/p&gt;&lt;p&gt;Additionally, I will follow up with you weekly regarding any opportunities that align with my profile. Please feel free to notify me of relevant updates at your convenience.&lt;/p&gt;&lt;p&gt;Thank you For your time, And I look forward To hearing From you.&lt;/p&gt;&lt;p&gt;Best regards,&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;SAYED TABREZ R&lt;/strong&gt;&lt;br&gt;RPA Developer&lt;br&gt;Coimbatore, India&lt;br&gt;Mobile: &lt;a href='tel:+917708955014'&gt;+91 77089 55014&lt;/a&gt;&lt;br&gt;Connect With Me On &lt;a href='https://www.linkedin.com/in/sayedtabrezr14'&gt;LinkedIn&lt;/a&gt;&lt;br&gt;Email: &lt;a href='mailto:sayedtabrezr@gmail.com'&gt;sayedtabrezr@gmail.com&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/body&gt;&lt;/html&gt;&quot;]" DisplayName="Send SMTP Mail Message" Email="sayedtabrezr@gmail.com" EnableSSL="True" From="sayedtabrezr@gmail.com" sap:VirtualizedContainerService.HintSize="416,169.6" sap2010:WorkflowViewState.IdRef="SendMail_4" IgnoreCRL="False" IsBodyHtml="True" Name="Sayed Tabrez" Password="ttec etnf gfli ngqy" Port="587" SecureConnection="Auto" Server="smtp.gmail.com" Subject="[&quot;Referral Request for RPA Developer Role at &quot;+Company]" To="[CurrentRow(1).ToString.ToLower.Trim]">
+                    <ui:SendMail.Files>
+                      <scg:List x:TypeArguments="InArgument(x:String)" Capacity="4">
+                        <InArgument x:TypeArguments="x:String">C:\Users\Riyaz\Downloads\Sayed Tabrez CV.pdf</InArgument>
+                      </scg:List>
+                    </ui:SendMail.Files>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:SendMail>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+          </Sequence>
+        </ActivityAction>
+      </ui:ForEachRow.Body>
+    </ui:ForEachRow>
+  </Sequence>
+</Activity>
